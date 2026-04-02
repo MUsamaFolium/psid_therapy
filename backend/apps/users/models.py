@@ -70,3 +70,9 @@ class TherapistProfile(models.Model):
 
     def __str__(self):
         return f"{self.title} {self.first_name} {self.last_name}"
+
+
+class Session(models.Model):
+  patient = models.ForeignKey('PatientProfile', on_delete=models.CASCADE)
+  date = models.DateField()
+  time = models.TimeField()
