@@ -3,3 +3,5 @@ djangorestframework
 psycopg2-binary
 django-environ
 Pillow
+djangorestframework 
+djangorestframework-simplejwt

@@ -20,12 +20,6 @@ class PatientProfileAdmin(admin.ModelAdmin):
       'phone_number'
   )
 
-  search_fields = (
-      'first_name',
-      'last_name',
-      'email',
-      'phone_number'
-  )
   ordering = ('-created_at',)
   readonly_fields = ('created_at', 'updated_at')
 
